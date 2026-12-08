@@ -1,1 +1,19 @@
-# enurpriv.github.io
+# Runes programmer – startside
+
+**Adresse:** https://enurpriv.github.io
+
+## Hva dette er
+Forsiden for alle programmene. Den har en lenke til hvert program.
+
+## Slik er programmene organisert
+- Hvert program har sitt eget repo, med kort norsk navn uten æøå.
+- Adressen er alltid https://enurpriv.github.io/navn/
+- Hvert repo har programmet i `index.html` og en `README.md` på norsk (hva, adresse, status).
+- Et nytt program legges til som et nytt kort i `index.html` her.
+
+## Programmer
+| Program | Repo | Adresse | Status |
+| --- | --- | --- | --- |
+| Månefase | [maanefase](https://github.com/enurpriv/maanefase) | https://enurpriv.github.io/maanefase/ | I bruk |
+| Kodeknekker | [kodeknekker](https://github.com/enurpriv/kodeknekker) | https://enurpriv.github.io/kodeknekker/ | Ferdig |
+| Børsoversikt | [bors](https://github.com/enurpriv/bors) | https://enurpriv.github.io/bors/ | Under arbeid |
