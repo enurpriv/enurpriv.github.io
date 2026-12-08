@@ -17,3 +17,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Månefase | [maanefase](https://github.com/enurpriv/maanefase) | https://enurpriv.github.io/maanefase/ | I bruk |
 | Kodeknekker | [kodeknekker](https://github.com/enurpriv/kodeknekker) | https://enurpriv.github.io/kodeknekker/ | Ferdig |
 | Børsoversikt | [bors](https://github.com/enurpriv/bors) | https://enurpriv.github.io/bors/ | I bruk |
+| Tømmekalender | [tommekalender](https://github.com/enurpriv/tommekalender) | https://enurpriv.github.io/tommekalender/ | I bruk |
