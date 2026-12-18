@@ -18,4 +18,7 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Kodeknekker | [kodeknekker](https://github.com/enurpriv/kodeknekker) | https://enurpriv.github.io/kodeknekker/ | Ferdig |
 | Børsoversikt | [bors](https://github.com/enurpriv/bors) | https://enurpriv.github.io/bors/ | I bruk |
 | Tømmekalender | [tommekalender](https://github.com/enurpriv/tommekalender) | https://enurpriv.github.io/tommekalender/ | I bruk |
+| Prisvakt | [prisvakt](https://github.com/enurpriv/prisvakt) | https://enurpriv.github.io/prisvakt/ | Ny |
+| Printkost | [printkost](https://github.com/enurpriv/printkost) | https://enurpriv.github.io/printkost/ | Ny |
+| Runes Kokebok | [kokebok](https://github.com/enurpriv/kokebok) | https://enurpriv.github.io/kokebok/ | Ny |
 | Fire på rad | [firepaarad](https://github.com/enurpriv/firepaarad) | https://enurpriv.github.io/firepaarad/ | Ferdig |
