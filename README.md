@@ -22,3 +22,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Printkost | [printkost](https://github.com/enurpriv/printkost) | https://enurpriv.github.io/printkost/ | Ny |
 | Runes Kokebok | [kokebok](https://github.com/enurpriv/kokebok) | https://enurpriv.github.io/kokebok/ | Ny |
 | Fire på rad | [firepaarad](https://github.com/enurpriv/firepaarad) | https://enurpriv.github.io/firepaarad/ | Ferdig |
+| Tenn lampen | [tennlampen](https://github.com/enurpriv/tennlampen) | https://enurpriv.github.io/tennlampen/ | Ny |
