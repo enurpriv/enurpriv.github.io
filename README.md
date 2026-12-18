@@ -23,3 +23,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Runes Kokebok | [kokebok](https://github.com/enurpriv/kokebok) | https://enurpriv.github.io/kokebok/ | Ny |
 | Fire på rad | [firepaarad](https://github.com/enurpriv/firepaarad) | https://enurpriv.github.io/firepaarad/ | Ferdig |
 | Tenn lampen | [tennlampen](https://github.com/enurpriv/tennlampen) | https://enurpriv.github.io/tennlampen/ | Ny |
+| Sorter | [sorter](https://github.com/enurpriv/sorter) | https://enurpriv.github.io/sorter/ | Ny |
