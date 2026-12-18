@@ -20,3 +20,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Tømmekalender | [tommekalender](https://github.com/enurpriv/tommekalender) | https://enurpriv.github.io/tommekalender/ | I bruk |
 | Prisvakt | [prisvakt](https://github.com/enurpriv/prisvakt) | https://enurpriv.github.io/prisvakt/ | Ny |
 | Printkost | [printkost](https://github.com/enurpriv/printkost) | https://enurpriv.github.io/printkost/ | Ny |
+| Runes Kokebok | [kokebok](https://github.com/enurpriv/kokebok) | https://enurpriv.github.io/kokebok/ | Ny |
