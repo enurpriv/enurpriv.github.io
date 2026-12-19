@@ -24,3 +24,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Fire på rad | [firepaarad](https://github.com/enurpriv/firepaarad) | https://enurpriv.github.io/firepaarad/ | Ferdig |
 | Tenn lampen | [tennlampen](https://github.com/enurpriv/tennlampen) | https://enurpriv.github.io/tennlampen/ | Ny |
 | Sorter | [sorter](https://github.com/enurpriv/sorter) | https://enurpriv.github.io/sorter/ | Ny |
+| TV-guiden | [tvguide](https://github.com/enurpriv/tvguide) | https://enurpriv.github.io/tvguide/ | Ny |
