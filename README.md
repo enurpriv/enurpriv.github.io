@@ -18,7 +18,7 @@ Programmene er delt i hovedgruppe og type. Startsiden har knapper for å filtrer
   - Logikk og puslespill: Tenn lampen, Sorter, Kodeknekker
   - Brettspill mot maskinen: Fire på rad
 - **Nytte**
-  - Hjem og hverdag: Tømmekalender, Runes Kokebok, TV-guiden, Diktafon
+  - Hjem og hverdag: Tømmekalender, Runes Kokebok, TV-guiden, Diktafon, Hjernesprut
   - Penger og priser: Børsoversikt, Prisvakt
   - Hobby og 3D-print: Printkost
   - Natur og himmel: Månefase
@@ -40,3 +40,4 @@ I tillegg har hvert kort et merke for teknisk type: App, Backend eller App + bac
 | Sorter | Spill – logikk | [sorter](https://github.com/enurpriv/sorter) | https://enurpriv.github.io/sorter/ | Ny |
 | TV-guiden | Nytte – hjem | [tvguide](https://github.com/enurpriv/tvguide) | https://enurpriv.github.io/tvguide/ | Ny |
 | Diktafon | Nytte – hjem | [diktafon](https://github.com/enurpriv/diktafon) | https://enurpriv.github.io/diktafon/ | Ny |
+| Hjernesprut | Nytte – hjem | [hjernesprut](https://github.com/enurpriv/hjernesprut) | https://enurpriv.github.io/hjernesprut/ | Ny |
