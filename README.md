@@ -25,3 +25,4 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 | Tenn lampen | [tennlampen](https://github.com/enurpriv/tennlampen) | https://enurpriv.github.io/tennlampen/ | Ny |
 | Sorter | [sorter](https://github.com/enurpriv/sorter) | https://enurpriv.github.io/sorter/ | Ny |
 | TV-guiden | [tvguide](https://github.com/enurpriv/tvguide) | https://enurpriv.github.io/tvguide/ | Ny |
+| Diktafon | [diktafon](https://github.com/enurpriv/diktafon) | https://enurpriv.github.io/diktafon/ | Ny |
