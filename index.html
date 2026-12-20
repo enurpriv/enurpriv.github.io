@@ -16,17 +16,28 @@
          font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 900px; margin: 0 auto; padding: 32px 16px 48px; }
   h1 { font-size: 2rem; margin: 0 0 4px; }
-  .ingress { color: var(--tekst2); margin: 0 0 24px; }
+  .ingress { color: var(--tekst2); margin: 0 0 20px; }
+  /* Filterknapper */
+  .filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+  .filter button { font: inherit; font-size: .95rem; padding: 8px 16px; min-height: 44px; border-radius: 999px; cursor: pointer;
+                   border: 1px solid var(--linje); background: var(--kort); color: var(--tekst); }
+  .filter button[aria-pressed="true"] { background: var(--aksent); border-color: var(--aksent); color: #fff; }
+  .filter.typer button { font-size: .85rem; min-height: 38px; padding: 6px 14px; }
+  /* Grupper og typer */
+  .gruppe { margin-top: 28px; }
+  .gruppe h2 { font-size: 1.5rem; margin: 0 0 4px; }
+  .type h3 { font-size: 1rem; color: var(--tekst2); font-weight: 600; margin: 16px 0 8px; }
   .programmer { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
   .program { display: block; background: var(--kort); border: 1px solid var(--linje); border-radius: 16px;
              padding: 18px; color: inherit; text-decoration: none; }
   a.program:hover { border-color: var(--aksent); }
   .ikon { font-size: 2rem; line-height: 1; }
-  .program h2 { font-size: 1.2rem; margin: 10px 0 4px; }
+  .program h4 { font-size: 1.2rem; margin: 10px 0 4px; }
   .program p { margin: 0; color: var(--tekst2); font-size: .95rem; }
   .merke { display: inline-block; margin-top: 10px; font-size: .8rem; padding: 2px 10px; border-radius: 999px;
            border: 1px solid var(--linje); color: var(--tekst2); }
-  .kommer { opacity: .65; }
+  .merke.teknisk { border-style: dashed; }
+  .skjult { display: none; }
   footer { margin-top: 32px; color: var(--tekst2); font-size: .85rem; }
 </style>
 </head>
@@ -35,89 +46,162 @@
   <h1>Runes programmer</h1>
   <p class="ingress">Små programmer laget med hjelp av Claude. Trykk på et program for å åpne det.</p>
 
-  <!-- Ett kort per program. Nye programmer legges til her. -->
-  <div class="programmer">
-    <a class="program" href="/maanefase/">
-      <div class="ikon">🌙</div>
-      <h2>Månefase</h2>
-      <p>Månefasen i dag, dager til fullmåne, månekalender og lufttrykk.</p>
-      <span class="merke">I bruk</span>
-    </a>
-
-    <a class="program" href="/kodeknekker/">
-      <div class="ikon">🎯</div>
-      <h2>Kodeknekker</h2>
-      <p>Gjett datamaskinens hemmelige fargekode.</p>
-      <span class="merke">Ferdig</span>
-    </a>
-
-    <a class="program" href="/firepaarad/">
-      <div class="ikon">🔴</div>
-      <h2>Fire på rad</h2>
-      <p>Spill fire på rad mot maskinen, med fem vanskelighetsgrader.</p>
-      <span class="merke">Ferdig</span>
-    </a>
-
-    <a class="program" href="/bors/">
-      <div class="ikon">📈</div>
-      <h2>Børsoversikt</h2>
-      <p>Kurser, kursutvikling, utbytte og analyse for aksjer på Oslo Børs.</p>
-      <span class="merke">I bruk</span>
-    </a>
-
-    <a class="program" href="/tommekalender/">
-      <div class="ikon">🗑️</div>
-      <h2>Tømmekalender</h2>
-      <p>MOVARs hentedager hjemme, rett inn i Google Kalender.</p>
-      <span class="merke">I bruk</span>
-    </a>
-
-    <a class="program" href="/prisvakt/">
-      <div class="ikon">🖨️</div>
-      <h2>Prisvakt</h2>
-      <p>Følger prisen på 3D-printeren Bambu Lab P3C og varsler ved prisfall.</p>
-      <span class="merke">Ny</span>
-    </a>
-
-    <a class="program" href="/printkost/">
-      <div class="ikon">🧮</div>
-      <h2>Printkost</h2>
-      <p>Hva koster en 3D-print? Filament, strøm, slitasje og salgspris fra Bambu Studio-fila.</p>
-      <span class="merke">Ny</span>
-    </a>
-    <a class="program" href="/kokebok/">
-      <div class="ikon">🍲</div>
-      <h2>Runes Kokebok</h2>
-      <p>Alle oppskriftene som app: kategorier, søk, favoritter og avkrysning mens du lager mat.</p>
-      <span class="merke">Ny</span>
-    </a>
-    <a class="program" href="/tennlampen/">
-      <div class="ikon">💡</div>
-      <h2>Tenn lampen</h2>
-      <p>Rolig hjernetrim: snu ledningene til strømmen når lampene.</p>
-      <span class="merke">Ny</span>
-    </a>
-    <a class="program" href="/sorter/">
-      <div class="ikon">🧪</div>
-      <h2>Sorter</h2>
-      <p>Rolig sortering: hell farger mellom flasker, eller skru muttere mellom bolter.</p>
-      <span class="merke">Ny</span>
-    </a>
-    <a class="program" href="/tvguide/">
-      <div class="ikon">📺</div>
-      <h2>TV-guiden</h2>
-      <p>TV-programmet for norske og svenske kanaler i 14 dager, med stjerner som følger med på seriene dine.</p>
-      <span class="merke">Ny</span>
-    </a>
-    <a class="program" href="/diktafon/">
-      <div class="ikon">🎙️</div>
-      <h2>Diktafon</h2>
-      <p>Snakk, så skrives det på bokmål. Tåler tenkepauser, og styres med talekommandoer.</p>
-      <span class="merke">Ny</span>
-    </a>
+  <!-- Filterknapper: velg hovedgruppe, og deretter eventuelt type -->
+  <div class="filter" id="grupper">
+    <button data-f="alle" aria-pressed="true">Alle</button>
+    <button data-f="spill" aria-pressed="false">🎮 Spill</button>
+    <button data-f="nytte" aria-pressed="false">🧰 Nytte</button>
   </div>
+  <div class="filter typer" id="typer"></div>
 
-  <footer>Hvert program ligger i sitt eget repo på GitHub under kontoen enurpriv.</footer>
+  <!-- Programmene står i hovedgruppe (section) og type (div).
+       Nytt program = nytt kort under riktig type. Ny type = ny div med data-type="gruppe/type". -->
+  <section class="gruppe" data-gruppe="spill">
+    <h2>🎮 Spill</h2>
+    <div class="type" data-type="spill/logikk">
+      <h3>Logikk og puslespill</h3>
+      <div class="programmer">
+        <a class="program" href="/tennlampen/">
+          <div class="ikon">💡</div>
+          <h4>Tenn lampen</h4>
+          <p>Rolig hjernetrim: snu ledningene til strømmen når lampene.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App</span>
+        </a>
+        <a class="program" href="/sorter/">
+          <div class="ikon">🧪</div>
+          <h4>Sorter</h4>
+          <p>Rolig sortering: hell farger mellom flasker, eller skru muttere mellom bolter.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App</span>
+        </a>
+        <a class="program" href="/kodeknekker/">
+          <div class="ikon">🎯</div>
+          <h4>Kodeknekker</h4>
+          <p>Gjett datamaskinens hemmelige fargekode.</p>
+          <span class="merke">Ferdig</span> <span class="merke teknisk">App</span>
+        </a>
+      </div>
+    </div>
+    <div class="type" data-type="spill/brett">
+      <h3>Brettspill mot maskinen</h3>
+      <div class="programmer">
+        <a class="program" href="/firepaarad/">
+          <div class="ikon">🔴</div>
+          <h4>Fire på rad</h4>
+          <p>Spill fire på rad mot maskinen, med fem vanskelighetsgrader.</p>
+          <span class="merke">Ferdig</span> <span class="merke teknisk">App</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="gruppe" data-gruppe="nytte">
+    <h2>🧰 Nytte</h2>
+    <div class="type" data-type="nytte/hjem">
+      <h3>Hjem og hverdag</h3>
+      <div class="programmer">
+        <a class="program" href="/tommekalender/">
+          <div class="ikon">🗑️</div>
+          <h4>Tømmekalender</h4>
+          <p>MOVARs hentedager hjemme, rett inn i Google Kalender.</p>
+          <span class="merke">I bruk</span> <span class="merke teknisk">Backend</span>
+        </a>
+        <a class="program" href="/kokebok/">
+          <div class="ikon">🍲</div>
+          <h4>Runes Kokebok</h4>
+          <p>Alle oppskriftene som app: kategorier, søk, favoritter og avkrysning mens du lager mat.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App + backend</span>
+        </a>
+        <a class="program" href="/tvguide/">
+          <div class="ikon">📺</div>
+          <h4>TV-guiden</h4>
+          <p>TV-programmet for norske og svenske kanaler i 14 dager, med stjerner som følger med på seriene dine.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App + backend</span>
+        </a>
+        <a class="program" href="/diktafon/">
+          <div class="ikon">🎙️</div>
+          <h4>Diktafon</h4>
+          <p>Snakk, så skrives det på bokmål. Tåler tenkepauser, og styres med talekommandoer.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App</span>
+        </a>
+      </div>
+    </div>
+    <div class="type" data-type="nytte/penger">
+      <h3>Penger og priser</h3>
+      <div class="programmer">
+        <a class="program" href="/bors/">
+          <div class="ikon">📈</div>
+          <h4>Børsoversikt</h4>
+          <p>Kurser, kursutvikling, utbytte og analyse for aksjer på Oslo Børs.</p>
+          <span class="merke">I bruk</span> <span class="merke teknisk">App + backend</span>
+        </a>
+        <a class="program" href="/prisvakt/">
+          <div class="ikon">🖨️</div>
+          <h4>Prisvakt</h4>
+          <p>Følger prisen på 3D-printeren Bambu Lab P3C og varsler ved prisfall.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App + backend</span>
+        </a>
+      </div>
+    </div>
+    <div class="type" data-type="nytte/hobby">
+      <h3>Hobby og 3D-print</h3>
+      <div class="programmer">
+        <a class="program" href="/printkost/">
+          <div class="ikon">🧮</div>
+          <h4>Printkost</h4>
+          <p>Hva koster en 3D-print? Filament, strøm, slitasje og salgspris fra Bambu Studio-fila.</p>
+          <span class="merke">Ny</span> <span class="merke teknisk">App + backend</span>
+        </a>
+      </div>
+    </div>
+    <div class="type" data-type="nytte/natur">
+      <h3>Natur og himmel</h3>
+      <div class="programmer">
+        <a class="program" href="/maanefase/">
+          <div class="ikon">🌙</div>
+          <h4>Månefase</h4>
+          <p>Månefasen i dag, dager til fullmåne, månekalender og lufttrykk.</p>
+          <span class="merke">I bruk</span> <span class="merke teknisk">App</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Hvert program ligger i sitt eget repo på GitHub under kontoen enurpriv. Merket med stiplet kant viser om programmet er en app, en bakgrunnsjobb (backend) eller begge deler.</footer>
 </main>
+<script>
+  // Filter: viser bare valgt hovedgruppe og type. Knappene for typer lages ut fra overskriftene over.
+  const grupper = document.querySelectorAll('.gruppe');
+  const typeRad = document.getElementById('typer');
+  let valgtGruppe = 'alle', valgtType = 'alle';
+
+  function vis() {
+    for (const g of grupper) {
+      const gruppeOk = valgtGruppe === 'alle' || g.dataset.gruppe === valgtGruppe;
+      g.classList.toggle('skjult', !gruppeOk);
+      for (const t of g.querySelectorAll('.type'))
+        t.classList.toggle('skjult', valgtType !== 'alle' && t.dataset.type !== valgtType);
+    }
+    for (const b of document.querySelectorAll('#grupper button')) b.setAttribute('aria-pressed', b.dataset.f === valgtGruppe);
+    for (const b of typeRad.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.f === valgtType);
+  }
+
+  function lagTypeKnapper() {
+    typeRad.innerHTML = '';
+    if (valgtGruppe === 'alle') return;
+    const g = document.querySelector(`.gruppe[data-gruppe="${valgtGruppe}"]`);
+    const knapp = (f, tekst) => { const b = document.createElement('button'); b.dataset.f = f; b.textContent = tekst; typeRad.append(b); };
+    knapp('alle', 'Alle typer');
+    for (const t of g.querySelectorAll('.type')) knapp(t.dataset.type, t.querySelector('h3').textContent);
+  }
+
+  document.getElementById('grupper').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    valgtGruppe = b.dataset.f; valgtType = 'alle'; lagTypeKnapper(); vis();
+  });
+  typeRad.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    valgtType = b.dataset.f; vis();
+  });
+</script>
 </body>
 </html>
