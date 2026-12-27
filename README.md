@@ -16,7 +16,7 @@ Programmene er delt i hovedgruppe og type. Startsiden har knapper for å filtrer
 
 - **Spill**
   - Logikk og puslespill: Tenn lampen, Sorter, Kodeknekker, Sjakknøtter
-  - Brettspill mot maskinen: Fire på rad
+  - Brettspill mot maskinen: Fire på rad, Steng boksen
 - **Nytte**
   - Hjem og hverdag: Tømmekalender, Runes Kokebok, TV-guiden, Diktafon, Hjernesprut
   - Penger og priser: Børsoversikt, Prisvakt
@@ -42,3 +42,4 @@ I tillegg har hvert kort et merke for teknisk type: App, Backend eller App + bac
 | Diktafon | Nytte – hjem | [diktafon](https://github.com/enurpriv/diktafon) | https://enurpriv.github.io/diktafon/ | Ny |
 | Hjernesprut | Nytte – hjem | [hjernesprut](https://github.com/enurpriv/hjernesprut) | https://enurpriv.github.io/hjernesprut/ | Ny |
 | Sjakknøtter | Spill – logikk | [sjakknotter](https://github.com/enurpriv/sjakknotter) | https://enurpriv.github.io/sjakknotter/ | Ny |
+| Steng boksen | Spill – brettspill | [stengboksen](https://github.com/enurpriv/stengboksen) | https://enurpriv.github.io/stengboksen/ | Ny |
