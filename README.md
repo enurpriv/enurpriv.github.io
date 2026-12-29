@@ -7,7 +7,7 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 
 ## Slik er programmene organisert
 - Hvert program har sitt eget repo, med kort norsk navn uten æøå.
-- Adressen er alltid https://enurpriv.github.io/navn/
+- Adressen er vanligvis https://enurpriv.github.io/navn/. Penningpoker har privat repo og åpnes fra Cloudflare.
 - Hvert repo har programmet i `index.html` og en `README.md` på norsk (hva, adresse, status).
 - Et nytt program legges til som et nytt kort i `index.html` her, under riktig gruppe og type.
 
@@ -17,6 +17,7 @@ Programmene er delt i hovedgruppe og type. Startsiden har knapper for å filtrer
 - **Spill**
   - Logikk og puslespill: Tenn lampen, Sorter, Kodeknekker, Sjakknøtter
   - Brettspill mot maskinen: Fire på rad, Steng boksen
+  - Kortspill: Penningpoker
 - **Nytte**
   - Hjem og hverdag: Tømmekalender, Runes Kokebok, TV-guiden, Diktafon, Hjernesprut
   - Penger og priser: Børsoversikt, Prisvakt
@@ -43,3 +44,4 @@ I tillegg har hvert kort et merke for teknisk type: App, Backend eller App + bac
 | Hjernesprut | Nytte – hjem | [hjernesprut](https://github.com/enurpriv/hjernesprut) | https://enurpriv.github.io/hjernesprut/ | Ny |
 | Sjakknøtter | Spill – logikk | [sjakknotter](https://github.com/enurpriv/sjakknotter) | https://enurpriv.github.io/sjakknotter/ | Ny |
 | Steng boksen | Spill – brettspill | [stengboksen](https://github.com/enurpriv/stengboksen) | https://enurpriv.github.io/stengboksen/ | Ny |
+| Penningpoker | Spill – kortspill | penningpoker (privat) | https://penningpoker.enurr.workers.dev | Ny |
