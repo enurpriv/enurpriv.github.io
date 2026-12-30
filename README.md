@@ -7,7 +7,7 @@ Forsiden for alle programmene. Den har en lenke til hvert program.
 
 ## Slik er programmene organisert
 - Hvert program har sitt eget repo, med kort norsk navn uten æøå.
-- Adressen er vanligvis https://enurpriv.github.io/navn/. Penningpoker og Kunnskapsstien har privat repo og åpnes fra Cloudflare.
+- Adressen er vanligvis https://enurpriv.github.io/navn/. Penningpoker, Kunnskapsstien og Hnefatafl har privat repo og åpnes fra Cloudflare.
 - Hvert repo har programmet i `index.html` og en `README.md` på norsk (hva, adresse, status).
 - Et nytt program legges til som et nytt kort i `index.html` her, under riktig gruppe og type.
 
@@ -16,7 +16,7 @@ Programmene er delt i hovedgruppe og type. Startsiden har knapper for å filtrer
 
 - **Spill**
   - Logikk og puslespill: Tenn lampen, Sorter, Kodeknekker, Sjakknøtter
-  - Brettspill: Fire på rad, Steng boksen, Kunnskapsstien
+  - Brettspill: Fire på rad, Steng boksen, Kunnskapsstien, Hnefatafl
   - Kortspill: Penningpoker
 - **Nytte**
   - Hjem og hverdag: Tømmekalender, Runes Kokebok, TV-guiden, Diktafon, Hjernesprut
@@ -46,3 +46,4 @@ I tillegg har hvert kort et merke for teknisk type: App, Backend eller App + bac
 | Steng boksen | Spill – brettspill | [stengboksen](https://github.com/enurpriv/stengboksen) | https://enurpriv.github.io/stengboksen/ | Ny |
 | Penningpoker | Spill – kortspill | penningpoker (privat) | https://penningpoker.enurr.workers.dev | Ny |
 | Kunnskapsstien | Spill – brettspill | kunnskapsstien (privat) | https://kunnskapsstien.enurr.workers.dev | Ny |
+| Hnefatafl | Spill – brettspill | hnefatafl (privat) | https://hnefatafl.enurr.workers.dev | Ny |
